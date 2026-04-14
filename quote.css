@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    background: #eff6ff;
+    color: #0f172a;
+}
+
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.9rem 1.2rem;
+    background: #ffffff;
+    border-bottom: 1px solid #dbe3f0;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    text-decoration: none;
+    color: #0f172a;
+    font-weight: 700;
+}
+
+.brand img {
+    width: 28px;
+    height: 28px;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #215dfc;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.quote-page {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 2rem 1rem 2.5rem;
+}
+
+.intro {
+    margin-bottom: 1.3rem;
+}
+
+.badge {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1e40af;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    padding: 0.35rem 0.7rem;
+    margin-bottom: 0.8rem;
+}
+
+.intro h1 {
+    font-size: 2rem;
+    margin-bottom: 0.6rem;
+}
+
+.intro p {
+    color: #475569;
+    line-height: 1.5;
+    max-width: 680px;
+}
+
+.form-card {
+    background: #ffffff;
+    border: 1px solid #dbe3f0;
+    border-radius: 12px;
+    padding: 1.2rem;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.form-card h2 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.field-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.9rem;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+input,
+select,
+textarea {
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 0.65rem 0.75rem;
+    font: inherit;
+    color: #0f172a;
+    background: #f8fafc;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.full-width {
+    margin-top: 0.9rem;
+}
+
+.actions {
+    margin-top: 1rem;
+    display: flex;
+    gap: 0.7rem;
+    align-items: center;
+}
+
+.actions button {
+    border: none;
+    background: #215dfc;
+    color: #ffffff;
+    font-weight: 700;
+    border-radius: 8px;
+    padding: 0.7rem 1rem;
+    cursor: pointer;
+}
+
+.actions a {
+    text-decoration: none;
+    color: #334155;
+    font-weight: 600;
+}
+
+@media (min-width: 370px) and (max-width: 700px) {
+    .quote-page {
+        padding: 1.2rem 0.75rem 1.8rem;
+    }
+
+    .intro h1 {
+        font-size: 1.5rem;
+    }
+
+    .field-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar {
+        padding: 0.8rem 0.75rem;
+    }
+
+    .brand span {
+        font-size: 0.95rem;
+    }
+}

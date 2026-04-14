@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swift Logistics.com</title>
+    <link rel="stylesheet" href="./stylesheet.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header class="header">
+        <div class="nav-bar">
+            <div class="nav-head">
+                <img src="./assets/cubes.svg" alt="">
+                <h3> <a href="./index.html">Swift Logistics</a></h3>
+            </div>
+            <nav class="nav">
+                <div class="nav-list">
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="./track.html">Tracking</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                    <button onclick="window.location.href='./quote.html'">Get a quote</button>
+                </div>   
+            </nav>
+            <button class="hamburger-btn" id="hamburger" aria-label="Open menu" aria-controls="menu" aria-expanded="false">
+                <img class="icon-hamburger" src="./assets/icon-hamburger.svg" alt="">
+                <img class="icon-close" src="./assets/icon-close.svg" alt="">
+            </button>
+        </div>
+            <div class="mobile-nav" id="menu">
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="./track.html">Tracking</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button onclick="window.location.href='./quote.html'">Get a quote</button>
+            </div>
+    </header>
+    <section class="section-1">
+        <div class="left">
+            <div class="p-1">
+                <p>Trusted by 10,000+ Businesses</p>
+            </div>
+            
+            <h1>Fast, Reliable Delivery Solutions</h1>
+            <div class="p-2">
+                <p>From local deliveries to global shipping, we provide comprehensive logistics solutions that keep your business moving forward.</p>
+            </div>
+            
+            <div class="buttons">
+                <button class="b-1">Get Started</button>
+                <button class="b-2">Learn More</button>
+            </div>
+        </div>
+        <div class="right">
+            <div class="rate">
+                <img src="./assets/bus.jpg" alt="">
+                <div class="rate-p">
+                    <p>99.8%</p>
+                    <p>On-Time Delivery.</p>
+                </div>
+                
+            </div>
+            
+        </div>
+    </section>
+    <section class="section-2">
+        <div class="header-2">
+            <h2>Why Choose Swift Logistics?</h2>
+            <p>We provide comprehensive logistics solutions tailored to your business needs.</p>
+        </div>
+        <div class="cards-1">
+            <div class="card-1">
+                <img src="./assets/truck-side.svg" alt="">
+                <h3>Fast Delivery</h3>
+                <p>Express shipping options available with same-day and next-day delivery.</p>
+            </div>
+            <div class="card-1">
+                <img src="./assets/marker.svg" alt="">
+                <h3>Real-Time Tracking</h3>
+                <p>Track your shipments in real-time with our advanced GPS technology.</p>
+            </div>
+            <div class="card-1">
+                <img src="./assets/shield.svg" alt="">
+                <h3>Secure Shipping</h3>
+                <p>Full insurance coverage and secure handling for all your valuable items.</p>
+            </div>
+            <div class="card-1">
+                <img src="./assets/clock-three.svg" alt="">
+                <h3>24/7 Operations</h3>
+                <p>Round-the-clock operations to meet your delivery deadlines anytime.</p>
+            </div>
+            <div class="card-1">
+                <img src="./assets/globe.svg" alt="">
+                <h3>Global Network</h3>
+                <p>Worldwide shipping coverage to over 200 countries and territories.</p>
+            </div>
+            <div class="card-1">
+                <img src="./assets/headphones.svg" alt="">
+                <h3>Dedicated Support</h3>
+                <p>Expert customer support team available to assist you at every step.</p>
+            </div>
+        </div>
+    </section>
+    <section class="section-3">
+        <div class="header-3">
+            <h2>Track Your Shipment</h2>
+            <p>Enter your tracking number to get real-time updates on your delivery.</p>
+        </div>
+        <div class="track">
+            <input type="text" placeholder="Enter your tracking number(eg.,SW1234567890)">
+            <button onclick="window.location.href='./track.html'">
+                <svg class="track-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle>
+                    <path d="M20 20L16.65 16.65" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                </svg>
+                <span>Track</span>
+            </button>
+        </div>
+    </section>
+    <section class="section-4" id="services">
+        <div class="header-4">
+            <h2>Our Services</h2>
+            <p>Comprehensive shipping solutions for every business need.</p>
+        </div>
+        <div class="cards-2">
+            <div class="card-2">
+                <img src="./assets/plane-departure.svg" alt="">
+                <h3>Air Freight</h3>
+                <p>Fast international shipping via air with express customs clearance.</p>
+                <ul>
+                    <li>24-48 hour delivery</li>
+                    <li>Door-to-door service</li>
+                    <li>Temperature controlled</li>
+                </ul>
+                <div class="prices">
+                    <p>From $99</p>
+                </div>
+                <button>Learn more</button>
+            </div>
+            <div class="card-2">
+                <img src="./assets/ship.svg" alt="">
+                <h3>Ocean Freight</h3>
+                <p>Cost-effective shipping for large volumes and heavy cargo.</p>
+                <ul>
+                    <li>Full container load</li>
+                    <li>Consolidated shipping</li>
+                    <li>Consolidated shipping</li>
+                </ul>
+                <div class="prices">
+                    <p>From $499</p>
+                </div>
+                <button>Learn more</button>
+            </div>
+            <div class="card-2">
+                <img src="./assets/truck-side.svg" alt="">
+                <h3>Ground Transport</h3>
+                <p>Reliable domestic shipping with flexible delivery options.</p>
+                <ul>
+                    <li>Same-day delivery</li>
+                    <li>Scheduled pickups</li>
+                    <li>Regional coverage</li>
+                </ul>
+                <div class="prices">
+                    <p>From $19</p>
+                </div>
+                <button>Learn more</button>
+            </div>
+            <div class="card-2">
+                <img src="./assets/box-open.svg" alt="">
+                <h3>Last Mile Delivery</h3>
+                <p>Final delivery to your customers with real-time tracking.</p>
+                <ul>
+                    <li>White glove service</li>
+                    <li>Signature required</li>
+                    <li>Installation available</li>
+                </ul>
+                <div class="prices">
+                    <p>From $29</p>
+                </div>
+                <button>Learn more</button>
+            </div>
+        </div>
+        <div class="facilities">
+            <div class="left-2">
+                <img src="./assets/staff.jpg" alt="">
+            </div>
+            
+            <div class="right-2">
+                <div class="right-top">
+                    <h3>State-of-the-Art Facilities</h3>
+                    <p>Our modern warehouses and distribution centers are equipped with the latest technology to ensure efficient handling and storage of your goods.</p>
+                </div>
+                <ul>
+                    <li>
+                        <h4>Climate Controlled</h4>
+                        <p>Temperature and humidity regulated storage</p>
+                    </li>
+                    <li>
+                        <h4>24/7 Security</h4>
+                        <p>Advanced surveillance and access control</p>
+                    </li>
+                    <li>
+                        <h4>Automated Systems</h4>
+                        <p>Efficient sorting and inventory management</p>
+                    </li>
+                </ul>
+                <button>Schedule a Tour</button>
+            </div>
+        </div>
+    </section>
+    <section class="section-5">
+        <div class="header-5">
+            <h2>Our Impact in Numbers</h2>
+            <p>Trusted by businesses worldwide for reliable logistics solutions.</p>
+        </div>
+        <div class="impact">
+            <div class="impacts">
+                <h2>50M+</h2>
+                <p>Packages Delivered</p>
+            </div>
+            <div class="impacts">
+                <h2>200+</h2>
+                <p>Countries Covered</p>
+            </div>
+            <div class="impacts">
+                <h2>10K+</h2>
+                <p>Business Partners</p>
+            </div>
+            <div class="impacts">
+                <h2>99.8%</h2>
+                <p>On-Time Delivery</p>
+            </div>
+        </div>
+    </section>
+    <section class="section-6" id="about">
+        <div class="header-6">
+            <h2>What Our Clients Say</h2>
+            <p>Don't just take our word for it - hear from our satisfied customers.</p>
+        </div>    
+            <div class="cards-3">
+                <div class="card-3">
+                    <div class="rateimg">
+                        <img src="./assets/rating star.png" alt="">
+                    </div>
+                    <div class="review">
+                        <p>"SwiftLogistics has transformed our shipping operations. Their real-time tracking and reliability have been game-changers for our business."</p>
+                    </div>
+                    <div class="rate-profile">
+                        <img src="./assets/michael-dam-mEZ3PoFGs_k-unsplash.jpg" alt="">
+                        <div class="profile-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Supply Chain Manager, TechCorp Inc.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-3">
+                    <div class="rateimg">
+                        <img src="./assets/rating star.png" alt="">
+                    </div>
+                    <div class="review">
+                        <p>"Outstanding service! The team is professional, responsive, and always goes above and beyond to ensure timely deliveries."</p>
+                    </div>
+                    <div class="rate-profile">
+                        <img src="./assets/jurica-koletic-7YVZYZeITc8-unsplash.jpg" alt="">
+                        <div class="profile-info">
+                            <h4>Michael Chen</h4>
+                            <p>Operations Director, Global Retail Co.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-3">
+                    <div class="rateimg">
+                        <img src="./assets/rating star.png" alt="">
+                    </div>
+                    <div class="review">
+                        <p>"We have been using SwiftLogistics for 3 years now. Their global network and competitive pricing make them our go-to logistics partner."</p>
+                    </div>   
+                    <div class="rate-profile">
+                        <img src="./assets/alex-suprun-ZHvM3XIOHoE-unsplash.jpg" alt="">
+                        <div class="profile-info">
+                            <h4>Emily Rodriguez</h4>
+                            <p>CEO, E-commerce Plus</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <section class="section-7">
+        <div class="left-3">
+            <h2>Ready to Optimize Your Logistics?</h2>
+            <p>Get a free quote today and discover how we can streamline your shipping operations.</p>
+            <div class="buttons-2">
+                <button class="b2-1" onclick="window.location.href='./quote.html'">Get Free Quote</button>
+                <button class="b2-2">Contact Sales</button>
+            </div>
+        </div>
+        <div class="right-3">
+            <img src="./assets/delivery pic.jpg" alt="">
+        </div>
+    </section>
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-brand">
+            <div class="footer-head">
+                <img src="./assets/cubes.svg" alt="">
+                <h3> <a href="./index.html">Swift Logistics</a></h3>
+            </div>
+            <p>Your trusted partner for fast, reliable, and secure delivery solutions worldwide</p>
+            <div class="social-icons">
+                <a href="#"><img src="./assets/facebook.svg" alt=""></a>
+                <a href="#"><img src="./assets/twitter-alt-circle.svg" alt=""></a>
+                <a href="#"><img src="./assets/linkedin-circle.svg" alt=""></a>
+                <a href="#"><img src="./assets/instagram-circle.svg" alt=""></a>
+            </div>
+        </div>
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="./track.html">Track Shipment</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">Careers</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Services</h3>
+            <ul>
+                <li><a href="#">Air Freight</a></li>
+                <li><a href="#">Ocean Freight</a></li>
+                <li><a href="#">Ground Transport</a></li>
+                <li><a href="#">Last Mile Delivery</a></li>
+                <li><a href="#">Warehousing</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <p>📍 123 Logistics Ave, Chicago, IL 60601</p>
+            <p>📞 +1 (800) 123-4567</p>
+            <p>✉️ info@swiftlogistics.com</p>
+        </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 SwiftLogistics. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+    <script src="./data.js"></script>
+</body>
+</html>

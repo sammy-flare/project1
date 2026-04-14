@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get a Quote | Swift Logistics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./quote.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="./index.html">
+            <img src="./assets/cubes.svg" alt="Swift Logistics logo">
+            <span>Swift Logistics</span>
+        </a>
+        <a class="back-link" href="./index.html">Back to Home</a>
+    </header>
+
+    <main class="quote-page">
+        <section class="intro">
+            <p class="badge">Free Estimate in Minutes</p>
+            <h1>Request a Shipping Quote</h1>
+            <p>
+                Fill in your shipment details and our team will send a custom logistics plan
+                with pricing that fits your business.
+            </p>
+        </section>
+
+        <section class="form-card">
+            <h2>Quote Details</h2>
+            <form class="quote-form">
+                <div class="field-grid">
+                    <label>
+                        Full Name
+                        <input type="text" name="fullName" placeholder="Jane Doe" required>
+                    </label>
+                    <label>
+                        Business Name
+                        <input type="text" name="businessName" placeholder="Acme Retail LLC">
+                    </label>
+                    <label>
+                        Email Address
+                        <input type="email" name="email" placeholder="you@company.com" required>
+                    </label>
+                    <label>
+                        Phone Number
+                        <input type="tel" name="phone" placeholder="+1 (000) 000-0000" required>
+                    </label>
+                    <label>
+                        Origin City
+                        <input type="text" name="origin" placeholder="Chicago, IL" required>
+                    </label>
+                    <label>
+                        Destination City
+                        <input type="text" name="destination" placeholder="Dallas, TX" required>
+                    </label>
+                    <label>
+                        Service Type
+                        <select name="serviceType" required>
+                            <option value="">Select service</option>
+                            <option>Air Freight</option>
+                            <option>Ocean Freight</option>
+                            <option>Ground Transport</option>
+                            <option>Last Mile Delivery</option>
+                        </select>
+                    </label>
+                    <label>
+                        Estimated Weight (kg)
+                        <input type="number" name="weight" min="1" placeholder="250" required>
+                    </label>
+                </div>
+
+                <label class="full-width">
+                    Additional Notes
+                    <textarea name="notes" rows="4" placeholder="Tell us about pickup date, cargo type, special handling, etc."></textarea>
+                </label>
+
+                <div class="actions">
+                    <button type="submit">Submit Quote Request</button>
+                    <a href="./index.html">Cancel</a>
+                </div>
+            </form>
+        </section>
+    </main>
+    <script src="./data.js"></script>
+</body>
+</html>

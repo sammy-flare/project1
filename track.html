@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Shipment | Swift Logistics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./track.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="./index.html">
+            <img src="./assets/cubes.svg" alt="Swift Logistics logo">
+            <span>Swift Logistics</span>
+        </a>
+        <a class="back-link" href="./index.html">Back to Home</a>
+    </header>
+
+    <main class="track-page">
+        <section class="hero">
+            <p class="badge">Real-Time Updates</p>
+            <h1>Track Your Shipment</h1>
+            <p>Enter your tracking number to see live delivery status, location, and estimated arrival.</p>
+        </section>
+
+        <section class="search-card">
+            <form class="search-form">
+                <label for="trackingNo">Tracking Number</label>
+                <div class="search-row">
+                    <input id="trackingNo" type="text" placeholder="SW1234567890" required>
+                    <button type="submit">Track</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="result-card">
+            <div class="result-head">
+                <h2>Shipment Details</h2>
+                <span class="status in-transit">In Transit</span>
+            </div>
+
+            <div class="details-grid">
+                <p><strong>Tracking #:</strong> SW1234567890</p>
+                <p><strong>Carrier:</strong> Swift Logistics</p>
+                <p><strong>Origin:</strong> Chicago, IL</p>
+                <p><strong>Destination:</strong> Dallas, TX</p>
+                <p><strong>Expected Delivery:</strong> Feb 14, 2026</p>
+                <p><strong>Service:</strong> Ground Express</p>
+            </div>
+
+            <div class="timeline">
+                <h3>Tracking Timeline</h3>
+                <div class="event completed">
+                    <div class="dot"></div>
+                    <div>
+                        <h4>Package Picked Up</h4>
+                        <p>Feb 11, 2026 - 09:20 AM</p>
+                    </div>
+                </div>
+                <div class="event completed">
+                    <div class="dot"></div>
+                    <div>
+                        <h4>Arrived at Sorting Facility</h4>
+                        <p>Feb 11, 2026 - 05:40 PM</p>
+                    </div>
+                </div>
+                <div class="event active">
+                    <div class="dot"></div>
+                    <div>
+                        <h4>In Transit to Destination Hub</h4>
+                        <p>Feb 12, 2026 - 07:15 AM</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <div class="dot"></div>
+                    <div>
+                        <h4>Out for Delivery</h4>
+                        <p>Pending</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
